@@ -7,7 +7,6 @@ I work on multi-agent reinforcement learning, mathematical optimisation baseline
 - **[CV (PDF)](https://github.com/calofonseca/calofonseca/blob/main/CV_Tiago_Fonseca.pdf)**
 - [LinkedIn](https://www.linkedin.com/in/tiago-calof/)
 - [Google Scholar](https://scholar.google.com/citations?user=NJ7znM0AAAAJ) (19 peer-reviewed publications, 287 citations)
-- Email: [tiagocarloscf@gmail.com](mailto:tiagocarloscf@gmail.com)
 
 ---
 
