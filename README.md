@@ -4,9 +4,10 @@ Energy AI researcher and ML systems lead based in Porto, Portugal.
 
 I work on multi-agent reinforcement learning, mathematical optimisation baselines and production ML infrastructure for real electricity grids, buildings, batteries and EV charging. I am finishing my PhD in Informatics Engineering at FEUP (University of Porto, thesis under review) and led up to seven full-time researchers and developers at the SoftCPS Research Group (ISEP and INESC TEC).
 
+- **[CV (PDF)](https://github.com/calofonseca/calofonseca/blob/main/CV_Tiago_Fonseca.pdf)**
 - [LinkedIn](https://www.linkedin.com/in/tiago-calof/)
 - [Google Scholar](https://scholar.google.com/citations?user=NJ7znM0AAAAJ) (19 peer-reviewed publications, 287 citations)
-- Email: `tiagocarloscf@gmail.com`
+- Email: [tiagocarloscf@gmail.com](mailto:tiagocarloscf@gmail.com)
 
 ---
 
@@ -15,9 +16,11 @@ I work on multi-agent reinforcement learning, mathematical optimisation baseline
 | Project | Role | Overview |
 | --- | --- | --- |
 | [**CityLearn**](https://github.com/citylearn-project/CityLearn) *(LF Energy · Linux Foundation)* | Lead Maintainer | Open-source Python simulation and RL benchmark for buildings, solar PV, batteries, EVs, dynamic pricing and grid flexibility (666 stars, 229 forks, 20,000+ six-month PyPI downloads). Authored EVLearn and led v3 across 21+ releases with strict non-leakage causality and 1,654 pytest checks. |
+| [**Algorithms**](https://github.com/Soft-CPS-Research-Group/Algorithms) | Lead Author | PyTorch training, benchmarking and ONNX export suite for energy community controllers, including entity-token attention TI-MARL, MADDPG, MATD3, Transformer policies and weekly MILP oracles (390+ commits and 50+ pull requests in the past year). |
 | [**Batuta**](https://github.com/Soft-CPS-Research-Group/batuta) ([docs](https://soft-cps-research-group.github.io/batuta/)) | Creator | Async Python, FastAPI, PostgreSQL and MCP job orchestrator scheduling and monitoring containerised PyTorch training and evaluation runs across Docker, Kubernetes, NVIDIA Blackwell GPUs and EuroHPC SLURM. |
 | [**energAIze UI**](https://github.com/Soft-CPS-Research-Group/energaize_ui) | Lead Author | Apache-2.0 React 18 and TypeScript operations console for managing renewable energy communities, household equipment, forecasting pipelines, KPIs and AI training runs. |
-| [**energAIze Inference**](https://github.com/Soft-CPS-Research-Group/energAIze_inference) & [**Fail-Safe**](https://github.com/Soft-CPS-Research-Group/energAIze_fail_safe) | Lead Architect | Production ONNX Runtime inference API and deterministic pre-dispatch safety checks with rule-based fallback used in live grid control. |
+| [**energAIze Inference**](https://github.com/Soft-CPS-Research-Group/energAIze_inference) & [**Fail-Safe**](https://github.com/Soft-CPS-Research-Group/energAIze_fail_safe) | Technical Lead | Production ONNX Runtime inference API and deterministic pre-dispatch safety checks with rule-based fallback used in live grid control. |
+| **Private Production & Research Systems** *(35+ private repositories)* | Technical Lead | Private organisation repositories behind live OPEVA and 37-home DEMFLEX operations (980+ private contributions in the past year). Covers six Dockerised async FastAPI and PostgreSQL microservices, four RabbitMQ brokers, 27 live telemetry collectors, forecasting pipelines and partner integration services. |
 
 ---
 
