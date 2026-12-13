@@ -1,8 +1,8 @@
 # Tiago Fonseca
 
-Energy AI researcher and ML systems lead based in Porto, Portugal.
+AI Tech Lead, ML systems engineer and PhD researcher based in Porto, Portugal.
 
-I work on multi-agent reinforcement learning, mathematical optimisation baselines and production ML infrastructure for real electricity grids, buildings, batteries and EV charging. I am finishing my PhD in Informatics Engineering at FEUP (University of Porto, thesis under review) and led up to seven full-time researchers and developers at the SoftCPS Research Group (ISEP and INESC TEC).
+I lead applied AI systems from problem definition to live 24/7 operation, writing the core multi-agent reinforcement learning, mathematical optimisation, backend and job-orchestration code myself. I am finishing my PhD in Informatics Engineering at FEUP (University of Porto, thesis under review) and lead up to seven full-time researchers and engineers at the SoftCPS Research Group (ISEP and INESC TEC).
 
 - **[Website](https://calofonseca.github.io/)** · **[CV (PDF)](https://github.com/calofonseca/calofonseca/blob/main/CV_Tiago_Fonseca.pdf)**
 - [LinkedIn](https://www.linkedin.com/in/tiago-calof/)
